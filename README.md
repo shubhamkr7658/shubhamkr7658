@@ -1,7 +1,7 @@
 <!-- GitHub Profile README for Shubham Kumar (shubhamkr7658) -->
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Shubham Kumar — AI Agents, RAG Pipelines, Full-Stack Systems & C++ DSA" />
+<img src="./banner.svg" width="100%" alt="Shubham Kumar — AI Agents, RAG Pipelines, Full-Stack Systems & C++ DSA" />
 
 <br/><br/>
 
